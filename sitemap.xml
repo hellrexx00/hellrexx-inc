@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://hellrexx.inc/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://hellrexx.inc/assets/poster-m1.jpg</video:thumbnail_loc>
+      <video:title>hellrexx.inc Master Showreel — Video Editing, Color Grading &amp; VFX</video:title>
+      <video:description>2:51 showreel by Anuj Marchande (AKA HELLREXX) featuring culinary cinema, commercial reels, music video VFX, and Log-to-Rec709 color grading.</video:description>
+      <video:content_loc>https://hellrexx.inc/assets/showreel-master.mp4</video:content_loc>
+      <video:duration>171</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hellrexx.inc/llms.txt</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
